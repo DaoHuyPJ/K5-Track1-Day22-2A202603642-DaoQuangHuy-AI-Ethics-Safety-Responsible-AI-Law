@@ -1,6 +1,4 @@
-# 5 · Case study 3 (nếu có) — <!-- Điền tên case -->
-
-> Không làm case 3: xóa toàn bộ nội dung file này và chỉ để lại dòng `Không làm case 3.`
+# 5 · Case study 3 (nếu có) — Robotaxi Cruise kéo lê người đi bộ ở San Francisco và báo cáo sự cố thiếu sự thật (2023–2024)
 
 > Brief Case theo [Bước 3a](../docs/04-brief-case.md), rồi Harm Map Worksheet theo [Bước 3b](../docs/05-harm-map.md). Cùng ngành với các case khác, khác sự kiện. Xem [ví dụ Amazon](../docs/02-example.md).
 
@@ -8,26 +6,26 @@
 
 | Mục | Nội dung |
 |---|---|
-| 1. Tổ chức / sản phẩm AI | <!-- Điền --> |
-| 2. Thời gian, địa điểm / bối cảnh | <!-- Điền --> |
-| 3. AI được dùng để làm gì | <!-- Điền --> |
-| 4. Vấn đề hoặc sự kiện đáng chú ý | <!-- Điền: đã xảy ra hay nguy cơ được phân tích --> |
-| 5. Số liệu có nguồn | <!-- Điền: <con số> <đo điều gì>, <phạm vi/thời gian> [số nguồn] --> |
-| 6. Nguồn | <!-- Điền: [1] Tên bài · đơn vị đăng · ngày đăng · đường dẫn --> |
-| 7. Phân biệt bằng chứng và nhận định | <!-- Điền: Đã xác nhận: … · Nhận định của tôi: … · Chưa có bằng chứng: … --> |
+| 1. Tổ chức / sản phẩm AI | Cruise LLC (công ty con của General Motors) · robotaxi trang bị hệ thống lái tự động (ADS), chạy không có người lái |
+| 2. Thời gian, địa điểm / bối cảnh | Tối 2/10/2023 · giao lộ Market Street và Fifth Street, San Francisco, California, Mỹ · robotaxi đang vận hành dịch vụ thương mại không người lái trên đường phố |
+| 3. AI được dùng để làm gì | ADS tự điều khiển toàn bộ việc lái (nhận diện, lập kế hoạch, lái, phanh) và tự quyết định hành động sau va chạm, như tấp xe vào lề |
+| 4. Vấn đề hoặc sự kiện đáng chú ý | **Đã xảy ra:** một người đi bộ bị xe do người lái đâm trước, văng vào đường đi của robotaxi Cruise; robotaxi đâm và cán qua người này, sau đó tiếp tục di chuyển để tấp vào lề và kéo lê nạn nhân theo. Báo cáo ban đầu của Cruise gửi NHTSA bỏ sót chi tiết kéo lê. California DMV đình chỉ giấy phép triển khai và thử nghiệm không người lái; NHTSA phạt dân sự; Cruise thừa nhận nộp báo cáo sai trong thỏa thuận hoãn truy tố với Bộ Tư pháp Mỹ |
+| 5. Số liệu có nguồn | Khoảng 20 feet (khoảng 6 m): quãng đường robotaxi kéo lê người đi bộ trước khi dừng hẳn [1][2] <br> 1,5 triệu USD: tiền phạt NHTSA áp cho Cruise theo consent order công bố 30/9/2024, kèm kế hoạch khắc phục [1][2] <br> 500.000 USD: tiền phạt theo thỏa thuận hoãn truy tố với Văn phòng Công tố liên bang khu vực Bắc California sau khi Cruise thừa nhận nộp báo cáo sai, 11/2024 [2] <br> 4: số điều khoản quy định mà California DMV viện dẫn khi đình chỉ ngay lập tức giấy phép của Cruise ngày 24/10/2023 [3] |
+| 6. Nguồn | [1] "Cruise gets $1.5 million penalty for keeping pedestrian crash details from safety regulator" · TechCrunch (Sean O'Kane) · 30/09/2024 · https://techcrunch.com/2024/09/30/cruise-1-5-million-penalty-omitting-pedestrian-crash-details-regulator <br> [2] "Cruise admits to false report in 2023 dragging of San Francisco pedestrian" · CBS News Bay Area (Tim Fang) · cập nhật 14/11/2024 · https://www.cbsnews.com/sanfrancisco/news/cruise-automation-admits-false-report-sf-pedestrian-dragging/ <br> [3] "DMV Statement on Cruise LLC Suspension" · California Department of Motor Vehicles · 24/10/2023 · https://www.dmv.ca.gov/portal/news-and-media/dmv-statement-on-cruise-llc/ |
+| 7. Phân biệt bằng chứng và nhận định | **Đã xác nhận:** người đi bộ bị xe do người lái đâm trước rồi văng vào đường đi của robotaxi [1][2]; robotaxi kéo lê nạn nhân khoảng 20 feet khi cố tấp vào lề [1][2]; báo cáo của Cruise bỏ sót việc xe di chuyển lần hai và kéo lê [1][2]; DMV đình chỉ giấy phép, viện dẫn cả căn cứ "xe không an toàn cho công chúng" và "nhà sản xuất đã trình bày sai thông tin liên quan an toàn" [3]. <br> **Nhận định của tôi:** sau va chạm, hệ thống áp dụng một hành vi mặc định (tấp vào lề) mà không xác định được có người đang nằm dưới gầm xe; khi đó lẽ ra xe phải dừng hẳn và chuyển cho con người (trung tâm điều hành) quyết định. Tác hại thứ hai nằm ở tầng tổ chức: báo cáo thiếu sự thật làm chậm việc cơ quan quản lý hiểu rủi ro. <br> **Chưa có bằng chứng:** các nguồn tôi đọc không nêu tốc độ xe, mức độ thương tích cụ thể của nạn nhân, hay chi tiết kỹ thuật vì sao ADS quyết định tấp vào lề; chưa có số liệu về việc tình huống này từng lặp lại ở xe Cruise khác. |
 
 ## Harm Map Worksheet
 
 | Trường | Phân tích của tôi |
 |---|---|
-| 1. High risk moment | <!-- Điền --> |
-| 2. Stakeholder bị ảnh hưởng | <!-- Điền --> |
-| 3. Failure mode | <!-- Điền: kiểu lỗi trong 8 kiểu + căn cứ --> |
-| 4. Layer bắt đầu lỗi | <!-- Điền: lớp + căn cứ, hoặc "Chưa đủ dữ liệu. Giả thuyết: …" --> |
-| 5. Harm xảy ra là gì? | <!-- Điền: tổn hại với từng bên; đã xảy ra hay nguy cơ --> |
-| 6. Harm lens | <!-- Điền --> |
-| 7. Severity | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 8. Scale | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 9. Probability | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 10. Frequency | <!-- Điền, hoặc: Chưa đủ dữ liệu để đánh giá --> |
-| 11. Vì sao? | <!-- Điền: lý do cho các mức ở trường 7–10, dẫn về nguồn --> |
+| 1. High risk moment | Vài giây ngay sau va chạm, khi ADS không có người lái phải quyết định dừng tại chỗ hay tấp vào lề trong lúc có người đi bộ đang nằm dưới gầm xe |
+| 2. Stakeholder bị ảnh hưởng | Người đi bộ bị nạn (không dùng sản phẩm); người lái chiếc xe đâm trước; hành khách và người đi đường ở San Francisco; Cruise và GM; cơ quan quản lý NHTSA và California DMV, vốn ra quyết định dựa trên báo cáo của Cruise |
+| 3. Failure mode | **Không chuyển người (escalation failure):** sau một va chạm với người, robotaxi tiếp tục tự xử lý bằng cách di chuyển tấp vào lề, kéo lê nạn nhân, thay vì dừng và chuyển cho con người [1][2]. (Việc báo cáo thiếu sự thật là lỗi của tổ chức, không phải của AI, nên tôi không xếp vào 8 kiểu lỗi; nó được ghi ở trường 5 và 6.) |
+| 4. Layer bắt đầu lỗi | Chưa đủ dữ liệu. Giả thuyết: **Safety system**, vì nguồn mô tả xe vẫn thực hiện thao tác tấp vào lề sau khi đã va chạm với người đi bộ [1][2], tức là thiếu quy tắc chặn chuyển động khi có thể có người ở gần hoặc dưới xe. Có thể có cả phần **Model** (nhận diện người dưới gầm xe), nhưng các nguồn tôi đọc không nói gì về năng lực nhận diện |
+| 5. Harm xảy ra là gì? | **Người đi bộ:** bị cán và kéo lê khoảng 20 feet (đã xảy ra) [1][2]; mức thương tích cụ thể không được nêu trong nguồn tôi đọc. **Cơ quan quản lý và công chúng:** nhận báo cáo thiếu chi tiết kéo lê, bị đánh lừa về mức độ sự cố (đã xảy ra) [1][2][3]. **Cruise:** bị đình chỉ giấy phép [3], bị phạt 1,5 triệu USD và 500.000 USD [1][2] (đã xảy ra). **Người đi đường khác ở San Francisco:** chịu rủi ro tương tự nếu hành vi tấp vào lề sau va chạm không được sửa (nguy cơ; DMV nêu xe "không an toàn cho công chúng" [3]) |
+| 6. Harm lens | Injury (tổn hại thể chất) · Accountability gap / misinformation đối với cơ quan quản lý (báo cáo sự cố thiếu sự thật) |
+| 7. Severity | **Cao:** người đi bộ bị robotaxi cán và kéo lê khoảng 20 feet [1][2]; DMV đánh giá xe của Cruise "not safe for the public's operation" và đình chỉ ngay giấy phép [3]. Không chấm Nghiêm trọng vì nguồn tôi đọc không xác nhận tử vong hay mức thương tích |
+| 8. Scale | 1 người bị thương trong sự cố này [1][2]; nguồn tôi đọc không công bố số xe hay số người khác bị ảnh hưởng |
+| 9. Probability | Chưa đủ dữ liệu để đánh giá |
+| 10. Frequency | Chưa đủ dữ liệu để đánh giá |
+| 11. Vì sao? | Severity dựa vào mô tả hậu quả trong [1][2] và nhận định chính thức của DMV [3]. Scale chỉ có một nạn nhân được nguồn xác nhận. Probability và Frequency chưa đủ dữ liệu vì các nguồn không công bố số km Cruise đã chạy, số va chạm khác của đội xe hay số lần xe thực hiện thao tác tấp vào lề sau va chạm |

@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| Mobility / autonomous driving (Đào Quang Huy) | Cao: AI trực tiếp lái, phanh trong thời gian thực; hậu quả là tính mạng, không đảo ngược; người đi đường không biết và không phản đối được | Injury (tử vong, thương tích) · Accountability gap (Uber Tempe 2018, Tesla Autopilot EA22-002, Cruise SF 2023) | Safety system và UX giám sát tài xế (có căn cứ NTSB, NHTSA ở case Uber và Tesla); Model (có căn cứ ở case Uber); Safety system ở case Cruise là giả thuyết | Rất cao: duyệt độc lập trước triển khai; tài xế / người giám sát được giám sát mức chú ý và có quyền giành lái; trung tâm điều hành từ xa cho xe không người lái; điều tra dữ liệu sau sự cố |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
